@@ -1,0 +1,29 @@
+choice	options	chosen	why	place in the paper (PDF page)
+source of machine descriptions	English product names of the trade ministry's tables; names of the customs nomenclature	the ministry's English names	the ten descriptions printed in Table B.1 are these, word for word apart from shortened endings	15, 51
+capital goods	official class of the trade ministry; UN broad categories	classes 110 and 120 of the ministry's economic categories	the paper names the ministry's official classification	15
+machines imported at least once by a production sector	apply; leave out	left out on public files; 02_classify.py --sector-imports applies it when the private file is there	needs the sector of the importer	15
+Wikipedia articles	version the authors read; version of today	version of 23 December 2026, revision numbers kept	no date is printed	48
+printed article names that are not titles	leave out; the article they lead to	the article the site leads to, listed in inputs/text/wikipedia.json	names such as "hook" or "clamp" have a longer title	48
+root form of a word	noun form; noun, then verb	noun, then verb when the noun form changes nothing	the paper names WordNet only	49
+words kept	any length; two letters or more, no digits	two letters or more, no digits	not stated	49
+documents in the word weights	machines and articles together; one kind	together	the paper speaks of all the combined documents	16, 49
+tariff	applied to all partners; with preferences	applied most-favoured-nation, simple average of the 6-digit product	the paper names the World Bank source only	14, 19
+product codes over time	one revision; each year's own	tariffs brought back to the 1996 codes, imports classified under each year's code	the weights are the imports of 1998	19
+weights of the sector tariffs	imports of 1998; of 1997	1998	equation 8; the note of Figure B.4 says 1997	19, 53
+year of task content	1998; 1997	1998	the text says 1998, the table notes 1997	21, 23
+hand-tool questions of O*NET	only the one that names tools; four on hands and objects	four: hands to handle objects or tools, handling and moving objects, arm-hand steadiness, manual dexterity	the paper says all questions related to hand tools and lists none; --manual strict gives the other reading	21
+scale of the scores	1 to 5; 0 to 100	0 to 100	Figure B.5 is in percent; the scale matters because the score multiplies the tariff	54
+U.S. to Brazilian occupations	none printed	O*NET 2010 codes to ISCO-88 (IBS crosswalks) to CBO 1994 (Muendler and others), plain averages	needed, not printed	21
+employment	contracts open on 31 December; all contracts of the year	open on 31 December	the usual stock, and the only one in the establishment files	14
+sector codes before 2006	bridge from the 1.0 codes; 1.0 codes throughout	the CNAE 2.0 class with most workers in the 2006 file, which holds both codes	the paper uses CNAE 2.0 for all years and prints no bridge	18
+sector codes in 1993	bridge from the older code; start in 1994	bridge through the 1994 file, which holds both codes (--pre 1994 for the other)	the control is the growth from 1993 to 1997; the public 1993 file has the older code only	23
+years of the regression	2006 to 2014 (full windows); 2002 to 2014; others	2002 to 2014	the first year whose earlier end, 1997, has import data; the printed number of observations does not settle it (out/count_cells.txt)	not stated
+five-year window	t-4 to t; t-5 to t-1	t-4 to t	the notes say in the past 5 years	18, 23
+prices of imports	current dollars; 2010 dollars	current dollars	year effects take out a common price level, apart from the 1 added inside the logarithm	18, 50
+output tariff of a sector	by class; by two-digit division	average of the products of the two-digit division	the statistics office's table from CNAE to ISIC classes refuses the script; the two-digit divisions are the same	18
+tariff on other inputs	import weights; input-output table	imports of 1998 of goods that are not capital goods	same weights as equation 8; the source is not stated	18
+standard errors	clustered by region and sector; by sector and year for Table B.10	as stated		23, 57
+imports by sector	private file; none public	an input with a stated layout; a stand-in for execution only	the match of importers to sectors is not public	14
+descriptions that name what they exclude	keep the whole text; take the "(excl. ...)" clause off	whole text	the paper prints shortened descriptions and does not say whether the text it compared was shortened too	15, 51
+sector with no import of robots, or of tools, or of other inputs in 1998	leave out; tariff of zero; weights of another year	leave out	its average tariff in equation 8 has no weights; the paper does not say what it does	19
+cells with no worker in 1993, 1997, t or t-5	leave out; add one worker	leave out	the logarithm does not exist; the paper does not say what it does	18

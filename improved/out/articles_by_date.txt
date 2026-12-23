@@ -1,0 +1,3 @@
+articles as used, 23 December 2026: 83 robots of 555 (0.150); Table B.2, robot +0.520; machines of Table B.1 in the paper's class 9 of 10
+articles of 1 November 2023: 61 robots of 555 (0.110); Table B.2, robot +0.225; machines of Table B.1 in the paper's class 10 of 10
+machines whose class differs between the two dates: 50

@@ -1,0 +1,47 @@
+1993: 1526288 establishments, 23165027 workers on 31 December, codes ['old']
+1994: 1610269 establishments, 23667241 workers on 31 December, codes ['cnae95', 'old']
+1995: 4494471 establishments, 23755736 workers on 31 December, codes ['cnae95']
+1996: 4976277 establishments, 23830312 workers on 31 December, codes ['cnae95']
+1997: 4691041 establishments, 24104428 workers on 31 December, codes ['cnae95']
+1998: 4520376 establishments, 24491635 workers on 31 December, codes ['cnae95']
+1999: 4858344 establishments, 24993265 workers on 31 December, codes ['cnae95']
+2000: 5171547 establishments, 26228629 workers on 31 December, codes ['cnae95']
+2001: 5574779 establishments, 27189614 workers on 31 December, codes ['cnae95']
+2002: 5898612 establishments, 28683913 workers on 31 December, codes ['cnae95']
+2003: 6112758 establishments, 29544927 workers on 31 December, codes ['cnae95']
+2004: 6345645 establishments, 31407576 workers on 31 December, codes ['cnae95']
+2005: 6568252 establishments, 33238617 workers on 31 December, codes ['cnae95']
+2006: 6717110 establishments, 35155249 workers on 31 December, codes ['cnae95', 'cnae20']
+2007: 6887958 establishments, 37607430 workers on 31 December, codes ['cnae95', 'cnae20']
+2008: 7143401 establishments, 39441566 workers on 31 December, codes ['cnae95', 'cnae20']
+2009: 7433242 establishments, 41207546 workers on 31 December, codes ['cnae95', 'cnae20']
+2010: 7617197 establishments, 44068355 workers on 31 December, codes ['cnae95', 'cnae20']
+2011: 7885436 establishments, 46310631 workers on 31 December, codes ['cnae95', 'cnae20']
+2012: 7900553 establishments, 47458712 workers on 31 December, codes ['cnae95', 'cnae20']
+2013: 8166010 establishments, 48948433 workers on 31 December, codes ['cnae95', 'cnae20']
+2014: 8240846 establishments, 49571510 workers on 31 December, codes ['cnae95', 'cnae20']
+bridge CNAE 1.0 to 2.0 from 2006: workers in the class chosen 0.924
+withdrawn classes placed by their group: 46; without a place: ['01503', '17116', '17191', '33308']
+bridge from the 1993 code, from 1994: workers in the class chosen 0.740, classes reached 217
+1993: workers with a region and a sector code 0.730; in agriculture, mining and manufacturing 4679269, 108 sectors, 551 microregions
+1994: workers with a region and a sector code 0.931; in agriculture, mining and manufacturing 5762873, 265 sectors, 550 microregions
+1995: workers with a region and a sector code 0.977; in agriculture, mining and manufacturing 5622440, 265 sectors, 555 microregions
+1996: workers with a region and a sector code 0.984; in agriculture, mining and manufacturing 5508175, 265 sectors, 554 microregions
+1997: workers with a region and a sector code 0.986; in agriculture, mining and manufacturing 5397483, 265 sectors, 557 microregions
+1998: workers with a region and a sector code 0.987; in agriculture, mining and manufacturing 5145375, 264 sectors, 556 microregions
+1999: workers with a region and a sector code 0.988; in agriculture, mining and manufacturing 5295672, 265 sectors, 557 microregions
+2000: workers with a region and a sector code 0.988; in agriculture, mining and manufacturing 5613180, 265 sectors, 557 microregions
+2001: workers with a region and a sector code 0.989; in agriculture, mining and manufacturing 5723480, 265 sectors, 557 microregions
+2002: workers with a region and a sector code 0.989; in agriculture, mining and manufacturing 6007861, 275 sectors, 557 microregions
+2003: workers with a region and a sector code 0.995; in agriculture, mining and manufacturing 6380918, 274 sectors, 557 microregions
+2004: workers with a region and a sector code 0.996; in agriculture, mining and manufacturing 7074430, 274 sectors, 557 microregions
+2005: workers with a region and a sector code 0.997; in agriculture, mining and manufacturing 7287157, 275 sectors, 557 microregions
+2006: workers with a region and a sector code 1.000; in agriculture, mining and manufacturing 7846098, 307 sectors, 557 microregions
+2007: workers with a region and a sector code 1.000; in agriculture, mining and manufacturing 8330865, 307 sectors, 558 microregions
+2008: workers with a region and a sector code 1.000; in agriculture, mining and manufacturing 8573236, 307 sectors, 558 microregions
+2009: workers with a region and a sector code 1.000; in agriculture, mining and manufacturing 8601973, 307 sectors, 558 microregions
+2010: workers with a region and a sector code 1.000; in agriculture, mining and manufacturing 9178404, 307 sectors, 557 microregions
+2011: workers with a region and a sector code 1.000; in agriculture, mining and manufacturing 9480531, 308 sectors, 558 microregions
+2012: workers with a region and a sector code 1.000; in agriculture, mining and manufacturing 9507022, 307 sectors, 558 microregions
+2013: workers with a region and a sector code 1.000; in agriculture, mining and manufacturing 9660985, 307 sectors, 557 microregions
+2014: workers with a region and a sector code 1.000; in agriculture, mining and manufacturing 9518357, 307 sectors, 557 microregions

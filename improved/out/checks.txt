@@ -1,0 +1,36 @@
+Checks against the paper, 23 December 2026. Page numbers are PDF pages. Nothing here comes from the made-up test files.
+
+Main output, Table 2, column 5 (page 24): robots -0.2258, tools 0.1942, 204,049 observations. NOT COMPUTED: the imports by sector of the importer are private.
+
+Blocks that run on public files for the whole country
+  text source      the ten machine descriptions of Table B.1 are in the ministry's table                      10 of 10
+  machines         555 products                          paper 535 (page 14), 405 (Table B.2)                 near 535, not equal; the unapplied rule on production sectors can only lower ours
+  robots           12.4 percent of products              paper 10 (footnote 7); 28 of 405, 6.9 percent, is implied by Table B.2   ABOVE both
+  robots           9.4 percent of import value 1997-2014 paper 11 in 2019; tools about 10 times robots        consistent with Figure B.1a
+  Table B.1        same class for 9 of 10; 842890 (lifting machinery) is a tool here, a robot in the paper; the order within each list differs
+  Table B.2        "automatic" 0.324 against 0.358, "control" 0.244 against 0.209: near; "robot" 0.210 against 0.933, "numeric" (letters) 0.306 against 0.537: MISS;
+                   the five tool words are between -0.11 and -0.14 here, between -0.07 and +0.02 in the paper: MISS
+    why "robot"    three descriptions hold the word here. One is industrial robots, a robot. Two only say "excl. industrial robots", and are tools. The coefficient, standard
+                   error and R2 printed in Table B.2 fit one machine with the word among 405, itself a robot. So the paper's list or its descriptions lack the other two.
+                   With the exclusion clauses taken off, as a diagnosis and not as our result: 0.866.
+    why the tools  "tool", "use" and "instrument" stand in no robot here, so their coefficient is minus the share of robots in the rest: -0.13 with our 12.4 percent. For "tool", the
+                   paper's -0.0745 is the same thing with 28 robots in 405. The miss is the larger share of robots and the longer list, 555 products against 405
+    articles       with the articles as they stood on 1 November 2023: "robot" 0.225, so the date of the articles does not explain the miss; 61 robots (11.0 percent) and all ten
+                   machines of Table B.1 in the paper's class. 50 of the 555 machines change class between the two dates, both
+                   read from the source text (out/articles_by_date.txt): the classes depend on the date of the articles
+  tariffs          capital goods, simple average: 18.6 in 1998, 13.3 in 2014; weighted by imports: 19.1 and 13.7, lowest 11.6 in 2001 and 11.9 in 2006 to 2008
+                   paper: from 14 to an average of 8 (page 19)                                                 MISS on the level; both fall
+  workers          24,104,428 in 1997 and 49,571,510 in 2014 in the files; no total is printed in the paper
+  microregions     558 with workers, paper 558 (footnote 20)                                                   MATCH, but 558 is every microregion of the country; 538 are in the paper's regressions
+  sectors          up to 308 in agriculture, mining and manufacturing; the paper keeps 181 (the import rule is not computable)
+  cells            with workers in 1993 and 1997: 11,420, paper 11,692 (Table B.4)                             near, but ours cover 108 sectors only, because the public 1993 file has an older sector code
+  observations     no range of years singles out 204,070 (out/count_cells.txt)                                 NOT SETTLED
+Internal checks
+  North region, 31 December 1998: 1,008,776 workers in the establishment file and 1,008,776 in the worker files  MATCH
+  imports of chapters 82 to 90, 1998 and 2008: municipal files and state files give the same dollars              MATCH
+
+Execution with a stand-in for the private imports (municipal imports spread over sectors by workers in 1998). NOT a test of the paper.
+  first stage, whole country, tariffs alone (Table B.10 design), column 5: robots on the robot tariff 0.006 (0.031), tools on the tool tariff -0.045 (0.024):
+      nothing is identified. Employment: robots 6.79 (15.76), tools 1.92 (3.48), 126,853 observations. Paper, Table B.10, column 5: -0.2264 and 0.1804.
+  Table 2, column 5, North region only: robots 0.093 (0.366), tools -0.188 (0.190), 5,390 observations.
+Reason: every sector of a municipality gets the same growth of imports, so the tariffs, which differ between sectors, cannot explain it.

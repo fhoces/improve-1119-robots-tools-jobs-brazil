@@ -1,0 +1,12 @@
+cells with workers in 1993 and 1997: 11420 (108 sectors reachable from the 1993 code) (paper, Table B.4: 11,692)
+cells with workers in 1994 and 1997: 23967
+t = 1998 to 2014: 167027 with 1993 and 1997, 332326 with 1994 and 1997, 494837 with no rule on earlier years (paper 204,070)
+t = 1999 to 2014: 156177 with 1993 and 1997, 322711 with 1994 and 1997, 483343 with no rule on earlier years (paper 204,070)
+t = 2000 to 2014: 146668 with 1993 and 1997, 300413 with 1994 and 1997, 459838 with no rule on earlier years (paper 204,070)
+t = 2001 to 2014: 136912 with 1993 and 1997, 279508 with 1994 and 1997, 434967 with no rule on earlier years (paper 204,070)
+t = 2002 to 2014: 127049 with 1993 and 1997, 258767 with 1994 and 1997, 409574 with no rule on earlier years (paper 204,070)
+t = 2003 to 2014: 116673 with 1993 and 1997, 237482 with 1994 and 1997, 383058 with no rule on earlier years (paper 204,070)
+t = 2004 to 2014: 106681 with 1993 and 1997, 216978 with 1994 and 1997, 355982 with no rule on earlier years (paper 204,070)
+t = 2005 to 2014: 96703 with 1993 and 1997, 196572 with 1994 and 1997, 327962 with no rule on earlier years (paper 204,070)
+t = 2006 to 2014: 86752 with 1993 and 1997, 176399 with 1994 and 1997, 298973 with no rule on earlier years (paper 204,070)
+t = 2007 to 2014: 77076 with 1993 and 1997, 156755 with 1994 and 1997, 270526 with no rule on earlier years (paper 204,070)

@@ -1,0 +1,15 @@
+MADE UP, FOR EXECUTION ONLY
+passed: text weights and cosine equal the formula of Appendix B.1.2
+passed: an automatic lathe is a robot and a hand saw a tool on a toy corpus
+passed: two-stage least squares equals the version with dummy variables
+passed: five-year windows add the right years
+passed: sector tariffs equal formula (8) computed by hand
+passed: instruments equal (9) and (10): routine with robots, manual with tools
+passed: machines never bought by a production sector are left out when the private file is there
+passed: no cell is lost: every region, sector and year is in the panel
+passed: column 5 gives back the planted effect of robots within three standard errors
+passed: column 5 gives back the planted effect of tools within three standard errors
+passed: without the instruments the sum of the two effects is far from the planted sum
+passed: with the instruments the sum is close to the planted sum
+passed: first stage has the planted signs
+passed: the version with tariffs alone runs (Table B.10)

@@ -1,0 +1,3 @@
+worker files read: AC1998.7z, AM1998.7z, AP1998.7z, PA1998.7z, RO1998.7z, RR1998.7z, TO1998.7z; contracts 1345152, open on 31 December 1008776
+workers whose occupation has a score: 0.924
+cells of region and sector with task content: 5832

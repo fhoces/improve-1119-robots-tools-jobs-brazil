@@ -1,0 +1,106 @@
+name in the paper	kind	article	revision	found
+Numerical control	robot	Computer numerical control	1392816829	yes
+Industrial robot	robot	Industrial robot	1391457515	yes
+Cartesian coordinate robot	robot	Cartesian coordinate robot	1360626037	yes
+Robotic arm	robot	Robotic arm	1391274136	yes
+SCARA	robot	SCARA	1309512488	yes
+Articulated robot	robot	Articulated robot	1386267637	yes
+Parallel manipulator	robot	Parallel manipulator	1387117661	yes
+Air hammer (fabrication)	tool	Air hammer (fabrication)	1312395028	yes
+Angle grinder	tool	Angle grinder	1392523249	yes
+Metalworking hand tool	tool	Metalworking hand tool	1389573406	yes
+Axe	tool	Axe	1392715147	yes
+Mortiser	tool	Mortiser	1368077657	yes
+Ball-peen hammer	tool	Ball-peen hammer	1389415260	yes
+Multiple lining tool	tool	Multiple lining tool	1093555968	yes
+Multi-tool	tool	Multi-tool	1390275175	yes
+Beam compass	tool	Beam compass	1366223627	yes
+Nail gun	tool	Nail gun	1389345525	yes
+Belt sander	tool	Belt sander	1384316843	yes
+Biscuit joiner	tool	Biscuit joiner	1305817914	yes
+Paniki	tool	Paniki	1083642278	yes
+Block plane	tool	Block plane	1376413588	yes
+Pickaxe	tool	Pickaxe	1390290735	yes
+Candle snuffer	tool	Candle snuffer	1391720199	yes
+Piercing saw	tool	Piercing saw	1353392745	yes
+Card scraper	tool	Card scraper	1386280867	yes
+Pliers	tool	Pliers	1358451293	yes
+C-clamp	tool	C-clamp	1377322958	yes
+Pneumatic torque wrench	tool	Torque wrench	1385554159	yes
+Ceramic tile cutter	tool	Ceramic tile cutter	1317309011	yes
+Podger spanner	tool	Podger spanner	1340462678	yes
+Porter-Cable	tool	Porter-Cable	1390795344	yes
+Circular saw	tool	Circular saw	1381143804	yes
+Pritchel	tool	Pritchel	1303723856	yes
+Clamp (tool)	tool	Clamp (tool)	1371638800	yes
+Profile gauge	tool	Profile gauge	1318596215	yes
+Claw tool	tool	Claw tool	1383498356	yes
+Corner chisel	tool	Corner chisel	1392455343	yes
+Random orbital sander	tool	Random orbital sander	1386342898	yes
+Crowbar (tool)	tool	Crowbar	1390919984	yes
+Reciprocating saw	tool	Reciprocating saw	1353333653	yes
+Die grinder	tool	Rotary tool	1371814399	yes
+Rivet gun	tool	Rivet gun	1308762699	yes
+Disc cutter	tool	Diamond disc cutter	1371794085	yes
+Rotary hammer	tool	Rotary hammer	1303181580	yes
+Domino joiner	tool	Domino joiner	1378558841	yes
+Drift pin	tool	Drift pin	1269461283	yes
+Sabre saw	tool	Sabre saw	1228915297	yes
+Electric torque wrench	tool	Torque wrench	1385554159	yes
+Sally saw	tool	Sally saw	1325707961	yes
+F-clamp	tool	F-clamp	1242612413	yes
+Sander	tool	Sander	1382219791	yes
+Fein Multimaster RS	tool	Fein Multimaster RS	1304825128	yes
+Fuller (tool)	tool	Fuller (tool)		no
+Scissors	tool	Scissors	1386758923	yes
+Hacking knife	tool	Hacking knife	1295025017	yes
+Screw extractor	tool	Screw extractor	1313880918	yes
+Hackle	tool	Hackle	1389458413	yes
+Hacksaw	tool	Hacksaw	1300376518	yes
+Scriber	tool	Scriber	1257585865	yes
+Halligan bar	tool	Halligan bar	1392517080	yes
+Set square	tool	Set square	1385447891	yes
+Hammer drill	tool	Hammer drill	1388745466	yes
+Set tool	tool	Set tool	1112327037	yes
+Hammer	tool	Hammer	1392882508	yes
+Shear (sheet metal)	tool	Shear (sheet metal)	1299124997	yes
+Hand saw	tool	Hand saw	1389865491	yes
+Shove knife	tool	Shove knife	1364857637	yes
+Hand scraper	tool	Hand scraper	1277764325	yes
+Shovel	tool	Shovel	1390933881	yes
+Handspike	tool	Handspike	1032127532	yes
+Slide hammer	tool	Slide hammer	1333054282	yes
+Hand steel	tool	Hand steel	1357116107	yes
+Snips	tool	Snips	1355142776	yes
+Hand truck	tool	Hand truck	1364238555	yes
+Spike maul	tool	Spike maul	1294403810	yes
+Hardy tool	tool	Hardy tool	1326755446	yes
+Spline roller	tool	Spline roller	1252904327	yes
+Hawk (plasterer's tool)	tool	Hawk (plasterer's tool)	1325406164	yes
+Stanley Odd Jobs	tool	Stanley Odd Jobs	1352790745	yes
+Heat gun	tool	Heat gun	1327346358	yes
+Stone and muller	tool	Stone and muller	1389100302	yes
+Honing steel	tool	Honing steel	1364139979	yes
+Hook (hand tool)	tool	Hook (hand tool)	1361118292	yes
+Tap wrench	tool	Tap wrench	1322691728	yes
+Hydraulic torque wrench	tool	Hydraulic torque wrench	1389201332	yes
+Ice scraper	tool	Ice scraper	1251161478	yes
+Thread restorer	tool	Thread restorer	1237275156	yes
+Impact wrench	tool	Impact wrench	1389191861	yes
+Tongs	tool	Tongs	1388104239	yes
+Jackhammer	tool	Jackhammer	1360754282	yes
+Track saw	tool	Plunge saw	1358719402	yes
+Jigsaw (tool)	tool	Jigsaw (tool)	1369205687	yes
+Trash hook	tool	Trash hook	1306062018	yes
+Knockout punch	tool	Knockout punch	1310707447	yes
+Upholstery hammer	tool	Upholstery hammer	1296121222	yes
+Laminate trimmer	tool	Laminate trimmer	1358867904	yes
+Vise	tool	Vise	1367469649	yes
+Machete	tool	Machete	1388541641	yes
+Wall chaser	tool	Wall chaser	1358719603	yes
+Machinist square	tool	Machinist square	1369829926	yes
+Wire brush	tool	Wire brush	1373916373	yes
+Magnetic switchable device	tool	Switchable magnet	1378932329	yes
+Workbench	tool	Workbench	1384238727	yes
+Measuring rod	tool	Measuring rod	1392102381	yes
+Wrench	tool	Wrench	1391998897	yes
