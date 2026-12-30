@@ -5,8 +5,8 @@
 | Study | Robots, Tools, and Jobs: Evidence from Brazilian Labor Markets |
 | Authors | Gustavo de Souza and Haishi Li, 2023 |
 | Version used | Federal Reserve Bank of Chicago Working Paper 2023-42, revision of 23 May 2025, https://doi.org/10.21033/wp-2023-42 |
-| Census score before | 3 of 7: the method is described in detail, no code or data published |
-| Census score after | 4 of 7: code now exists for the whole chain, and the steps with a public source run; mark "our code" |
+| Census score before | 2 of 6: the method is described in detail, no code or data published |
+| Census score after | 3 of 6: code now exists for the whole chain, and the steps with a public source run; mark "our code" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 8.64 dollars at API list prices: 5.09 for the searches, the code and its checks and 3.55 for the second check and this repository |
